@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Team ChilledBeer | Video Editor Hiring</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#FFC107',
+                            amber: '#FF8F00',
+                            dark: '#0F0F11',
+                            surface: '#18181B',
+                            light: '#E4E4E7'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-panel {
+            background: rgba(24, 24, 27, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(255, 193, 7, 0.15);
+        }
+        .code-block {
+            background: #0d0d0d;
+            border-left: 3px solid #FFC107;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-brand-light font-sans antialiased selection:bg-brand-gold selection:text-black">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-panel border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-beer-mug-empty text-brand-gold text-2xl"></i>
+                    <span class="text-xl font-bold tracking-tight">Chilled<span class="text-brand-gold">Beer</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#vibe" class="hover:text-brand-gold transition-colors px-3 py-2 rounded-md text-sm font-medium">The Vibe</a>
+                        <a href="#work" class="hover:text-brand-gold transition-colors px-3 py-2 rounded-md text-sm font-medium">Best Work</a>
+                        <a href="#apply" class="bg-brand-gold text-black hover:bg-brand-amber transition-all px-4 py-2 rounded-full text-sm font-bold shadow-lg shadow-brand-gold/20">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full z-0 opacity-20 pointer-events-none">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-brand-gold rounded-full mix-blend-screen filter blur-[100px]"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-brand-amber rounded-full mix-blend-screen filter blur-[100px]"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 mb-8 backdrop-blur-sm">
+                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                <span class="text-sm font-mono text-gray-300">HIRING: VIDEO EDITOR (FREELANCE)</span>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6">
+                Code. Startups. <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-gold to-brand-amber">Real Talk.</span>
+            </h1>
+            
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-400">
+                I'm building <span class="text-white font-semibold">ChilledBeer</span> for developers who want the truth about startups, tech, and life in Bangalore. No fluff, just value.
+            </p>
+            
+            <div class="mt-10 flex justify-center gap-4">
+                <a href="#apply" class="group relative inline-flex items-center justify-center px-8 py-3 text-base font-bold text-black bg-brand-gold rounded-lg hover:bg-brand-amber transition-all duration-200 neon-glow">
+                    <i class="fa-solid fa-bolt mr-2 group-hover:animate-pulse"></i> Start Editing
+                </a>
+                <a href="https://www.youtube.com/@ChilledBeer" target="_blank" class="inline-flex items-center justify-center px-8 py-3 text-base font-medium text-white border border-white/20 rounded-lg hover:bg-white/10 transition-all">
+                    <i class="fa-brands fa-youtube mr-2"></i> Visit Channel
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Requirement (Code Block Style) -->
+    <section id="vibe" class="py-20 bg-brand-surface border-y border-white/5">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">The Mission 🚀</h2>
+                    <p class="text-gray-400 mb-4 text-lg">
+                        I work at a high-growth startup in Bangalore. My time is limited, but my ideas aren't. I shoot raw, honest content about the SDE life.
+                    </p>
+                    <p class="text-gray-400 mb-6 text-lg">
+                        I need an editor who understands <span class="text-brand-gold">pacing</span>. I don't need fancy 3D transitions. I need someone who can keep the viewer hooked for 8 minutes straight.
+                    </p>
+                    
+                    <ul class="space-y-4 font-mono text-sm text-gray-300">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-3"></i> Proficient in Premiere Pro / Filmora</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-3"></i> Knows meme culture & tech humor</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-3"></i> Can turn a boring "talking head" into a story</li>
+                    </ul>
+                </div>
+
+                <!-- Fake Code Editor UI -->
+                <div class="rounded-xl overflow-hidden bg-[#1e1e1e] shadow-2xl border border-white/10 transform md:rotate-2 hover:rotate-0 transition-transform duration-500">
+                    <div class="bg-[#2d2d2d] px-4 py-2 flex items-center gap-2 border-b border-white/5">
+                        <div class="flex gap-1.5">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+                        <span class="ml-4 text-xs text-gray-400 font-mono">editor_config.json</span>
+                    </div>
+                    <div class="p-6 font-mono text-sm leading-relaxed">
+                        <div class="text-gray-400"><span class="text-purple-400">const</span> <span class="text-blue-400">perfectEditor</span> = {</div>
+                        <div class="ml-4 text-green-400">"style"</div>: <span class="text-brand-gold">"Fast-paced & Witty"</span>,
+                        <div class="ml-4 text-green-400">"turnaround"</div>: <span class="text-brand-gold">"48 hours"</span>,
+                        <div class="ml-4 text-green-400">"tools"</div>: [<span class="text-brand-gold">"Premiere"</span>, <span class="text-brand-gold">"CapCut"</span>, <span class="text-brand-gold">"Brain"</span>],
+                        <div class="ml-4 text-green-400">"attitude"</div>: <span class="text-brand-gold">"Problem Solver"</span>
+                        <div class="text-gray-400">};</div>
+                        <br>
+                        <div class="text-gray-500">// If this looks like you, apply below.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Work Section -->
+    <section id="work" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold">The Content Style</h2>
+                <p class="text-gray-400 mt-2">Here are some examples of what I create. I need you to take this to level 10.</p>
+            </div>
+
+            <!-- Video Grid -->
+            <!-- Changed grid to 2 columns to fit the 2 video request -->
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                
+                <!-- Video 1 (Long Form) -->
+                <div class="group bg-brand-surface rounded-xl overflow-hidden border border-white/5 hover:border-brand-gold/50 transition-all">
+                    <!-- Standard CSS Aspect Ratio (16:9) to ensure visibility -->
+                    <div class="relative w-full pb-[56.25%] bg-black">
+                         <!-- Uses clean URL without tracking params -->
+                         <iframe class="absolute inset-0 w-full h-full" src="https://www.youtube.com/embed/SVVpGOyQLXs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-4">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-bold bg-brand-gold text-black px-2 py-0.5 rounded">TECH</span>
+                            <span class="text-xs text-gray-500">Long Form</span>
+                        </div>
+                        <h3 class="font-bold text-lg">Coding in 2026 Strategy</h3>
+                        <p class="text-xs text-red-400 mt-1 hidden" id="error-note-1">*If not playing, check "Allow Embedding" in YT Studio</p>
+                    </div>
+                </div>
+
+                <!-- Video 2 (Long Form) -->
+                <div class="group bg-brand-surface rounded-xl overflow-hidden border border-white/5 hover:border-brand-gold/50 transition-all">
+                     <!-- Standard CSS Aspect Ratio (16:9) to ensure visibility -->
+                    <div class="relative w-full pb-[56.25%] bg-black">
+                        <!-- Uses clean URL without tracking params -->
+                        <iframe class="absolute inset-0 w-full h-full" src="https://www.youtube.com/embed/wC3WhSFRXp0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-4">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-bold bg-white text-black px-2 py-0.5 rounded">VLOG</span>
+                            <span class="text-xs text-gray-500">Long Form</span>
+                        </div>
+                        <h3 class="font-bold text-lg">Day in Life of BLR Dev</h3>
+                        <p class="text-xs text-red-400 mt-1 hidden" id="error-note-2">*If not playing, check "Allow Embedding" in YT Studio</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Highlighted Channel Link Row -->
+            <div class="group relative rounded-xl overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-r from-brand-gold to-brand-amber opacity-90 group-hover:opacity-100 transition-opacity"></div>
+                <div class="relative p-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+                    <div class="text-black">
+                        <h3 class="text-2xl font-bold mb-2 flex items-center justify-center md:justify-start gap-2">
+                            <i class="fa-solid fa-film"></i> Want to see more?
+                        </h3>
+                        <p class="font-medium text-black/80 max-w-xl">
+                            Check out the shorts and recent uploads on the main channel to truly grasp the editing style and humor we are looking for.
+                        </p>
+                    </div>
+                    <a href="https://www.youtube.com/@ChilledBeer/" target="_blank" class="px-8 py-3 bg-black text-brand-gold font-bold rounded-lg hover:scale-105 transition-transform shadow-xl whitespace-nowrap">
+                        <i class="fa-brands fa-youtube mr-2"></i> Go to Channel
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Application Section -->
+    <section id="apply" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-brand-gold/5"></div>
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+            <h2 class="text-4xl font-bold mb-6">Ready to Join?</h2>
+            <p class="text-xl text-gray-300 mb-10">
+                Fill out the form below. Show me your best work. <br>
+                If you're good, we start immediately.
+            </p>
+            
+            <div class="bg-brand-surface p-1 rounded-2xl inline-block shadow-2xl">
+                <a href="https://forms.gle/71LkodvzmTxLh9t87" target="_blank" class="block bg-brand-gold text-black text-xl font-bold px-12 py-5 rounded-xl hover:bg-brand-amber transition-colors flex items-center gap-3">
+                    <span>Apply Now via Google Form</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <p class="mt-6 text-sm text-gray-500">
+                *Only applicants with a portfolio link will be considered.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-white/5 text-center text-gray-600 text-sm">
+        <p>&copy; 2026 ChilledBeer. All rights reserved.</p>
+        <div class="mt-4 flex justify-center gap-6">
+            <a href="https://www.youtube.com/@ChilledBeer" class="hover:text-brand-gold transition-colors"><i class="fa-brands fa-youtube text-xl"></i></a>
+            <a href="#" class="hover:text-brand-gold transition-colors"><i class="fa-brands fa-twitter text-xl"></i></a>
+            <a href="#" class="hover:text-brand-gold transition-colors"><i class="fa-brands fa-instagram text-xl"></i></a>
+        </div>
+    </footer>
+
+    <!-- Script to fix aspect ratios for shorts if needed -->
+    <script>
+        // Simple console log for the dev
+        console.log("Welcome to ChilledBeer Source. If you're reading this, you're already halfway hired.");
+    </script>
+</body>
+</html>
